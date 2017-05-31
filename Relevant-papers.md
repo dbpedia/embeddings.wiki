@@ -1,1 +1,2 @@
-| Conference    | Year           | Title  | Paper Link | Github link | Dataset link |
+| Conference/Year| Title                 | Paper (link)       | Github (link)    | Dataset(link) 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
