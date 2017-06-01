@@ -2,7 +2,7 @@
 
 | Conference/Year| Title                 | Paper        | GitHub       | Dataset(s) 
 | -------------- | --------------------- | ------------------| ----------------| :-------:
-| NIP 2013 | Translating Embeddings for Modeling Multi-relational Data | https://www.utc.fr/~bordesan/dokuwiki/_media/en/transe_nips13.pdf | https://github.com/thunlp/KB2E | [1,2]
+| NIPS 2013 | Translating Embeddings for Modeling Multi-relational Data | https://www.utc.fr/~bordesan/dokuwiki/_media/en/transe_nips13.pdf | https://github.com/thunlp/KB2E | [1,2]
 | AAAI 2016 | Holographic Embeddings of Knowledge Graphs | https://arxiv.org/abs/1510.04935 | https://github.com/mnick/holographic-embeddings | [1,2]
 |...
 
