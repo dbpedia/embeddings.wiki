@@ -5,7 +5,7 @@
 | NIPS 2013 | Translating Embeddings for Modeling Multi-relational Data | https://www.utc.fr/~bordesan/dokuwiki/_media/en/transe_nips13.pdf | https://github.com/thunlp/KB2E | [1,2]
 | AAAI 2015 | Learning Entity and Relation Embeddings for Knowledge Graph Completion | https://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/download/9571/9523 | https://github.com/thunlp/KB2E | [1,2]
 | AAAI 2016 | Holographic Embeddings of Knowledge Graphs | https://arxiv.org/abs/1510.04935 | https://github.com/mnick/holographic-embeddings | [1,2]
-| arXiv 2016|Bag of Tricks for Efficient Text Classification | https://arxiv.org/pdf/1607.01759.pdf | https://github.com/facebookresearch/fastText#enriching-word-vectors-with-subword-information | https://github.com/facebookresearch/fastText | 3
+| arXiv 2016| Bag of Tricks for Efficient Text Classification | https://arxiv.org/pdf/1607.01759.pdf | https://github.com/facebookresearch/fastText|  [3]
 
 ### Datasets
 
