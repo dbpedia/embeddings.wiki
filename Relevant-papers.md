@@ -8,6 +8,7 @@
 | ICML 2016 | Complex Embeddings for Simple Link Prediction | http://proceedings.mlr.press/v48/trouillon16.pdf |https://github.com/ttrouill/complex|[1,2]
 | arXiv 2016| Bag of Tricks for Efficient Text Classification | https://arxiv.org/pdf/1607.01759.pdf | https://github.com/facebookresearch/fastText|  [3]
 
+
 ### Datasets
 
 | # | Dataset | Link
