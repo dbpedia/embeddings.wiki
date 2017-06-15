@@ -8,6 +8,7 @@
 | AAAI 2016 | Holographic Embeddings of Knowledge Graphs | https://arxiv.org/abs/1510.04935 | https://github.com/mnick/holographic-embeddings | [1,2]
 | ICML 2016 | Complex Embeddings for Simple Link Prediction | http://proceedings.mlr.press/v48/trouillon16.pdf |https://github.com/ttrouill/complex|[1,2]
 | arXiv 2016| Bag of Tricks for Efficient Text Classification | https://arxiv.org/pdf/1607.01759.pdf | https://github.com/facebookresearch/fastText|  [3]
+| AAAI 2017 | SSP: Semantic Space Projection for Knowledge Graph Embedding with Text Descriptions | https://arxiv.org/pdf/1604.04835.pdf|https://github.com/BookmanHan/Embedding| [1,2]
 
 
 ### Datasets
