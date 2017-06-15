@@ -1,7 +1,7 @@
 ### Papers
 
 Model | Conference/Year| Title                 | Paper        | GitHub       | Dataset(s) 
-| --------- | --------- | ------------------------- | ------------------------- --------- :-------:
+| --------- | --------- | ------------------------- | ------------------------- |--------- |-------|
 TransE | NIPS 2013 | Translating Embeddings for Modeling Multi-relational Data | https://www.utc.fr/~bordesan/dokuwiki/_media/en/transe_nips13.pdf | https://github.com/glorotxa/SME | [1,2]
 NTN | ICLR 2015 | Embedding entities and relations for learning and inference in knowledge bases | https://arxiv.org/pdf/1412.6575.pdf | https://github.com/ttrouill/complex|[1,2]
 TransR | AAAI 2015 | Learning Entity and Relation Embeddings for Knowledge Graph Completion | https://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/download/9571/9523 | https://github.com/thunlp/KB2E/tree/master/TransR | [1,2]
