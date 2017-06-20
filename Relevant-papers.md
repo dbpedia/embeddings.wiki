@@ -3,7 +3,7 @@
 Model | Conference/Year| Title                 | Paper        | GitHub       | Dataset(s) 
 | --------- | --------- | ------------------------- | ------------------------- |--------- |-------|
 TransE | NIPS 2013 | Translating Embeddings for Modeling Multi-relational Data | https://www.utc.fr/~bordesan/dokuwiki/_media/en/transe_nips13.pdf | https://github.com/glorotxa/SME | [1,2]
-NTN | ICLR 2015 | Embedding entities and relations for learning and inference in knowledge bases | https://arxiv.org/pdf/1412.6575.pdf | https://github.com/ttrouill/complex|[1,2]
+DistMult | ICLR 2015 | Embedding entities and relations for learning and inference in knowledge bases | https://arxiv.org/pdf/1412.6575.pdf | https://github.com/ttrouill/complex|[1,2]
 TransR | AAAI 2015 | Learning Entity and Relation Embeddings for Knowledge Graph Completion | https://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/download/9571/9523 | https://github.com/thunlp/KB2E/tree/master/TransR | [1,2]
 HolE| AAAI 2016 | Holographic Embeddings of Knowledge Graphs | https://arxiv.org/abs/1510.04935 | https://github.com/mnick/holographic-embeddings | [1,2]
 CompLex| ICML 2016 | Complex Embeddings for Simple Link Prediction | http://proceedings.mlr.press/v48/trouillon16.pdf |https://github.com/ttrouill/complex|[1,2]
